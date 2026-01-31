@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "forest-focus-native",
+    "name": "专注森林",
     "slug": "forest-focus-native",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,22 +8,29 @@
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#f0fdf4"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zone49.forestfocusnative"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#f0fdf4"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.zone49.forestfocusnative"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "60b0e240-ced3-4200-8bf5-52e82fabdd8c"
+      }
     }
   }
 }
